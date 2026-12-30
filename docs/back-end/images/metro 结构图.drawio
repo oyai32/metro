@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="列车模拟引擎架构图" id="FkhVuYEQS__bsRvPo7uT">
+    <mxGraphModel dx="1666" dy="2330" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-20" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#F3F4F6;strokeColor=#E5E7EB;strokeWidth=1.5;" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;div style=&quot;font-size: 17px; font-weight: bold; color: rgb(17, 24, 39);&quot;&gt;MySQL&lt;/div&gt;&lt;div style=&quot;font-size: 12px; color: rgb(75, 85, 99); margin-top: 4px;&quot;&gt;基础数据·、业务数据持久化&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="320" x="462" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-21" edge="1" parent="1" source="YQekMKJYlpHaSLCrG0q4-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.5;endArrow=classic;fontColor=#4B5563;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="YQekMKJYlpHaSLCrG0q4-22" value="加载基础数据">
+          <mxGeometry relative="1" x="-0.0243" as="geometry">
+            <Array as="points">
+              <mxPoint x="622" y="-20" />
+              <mxPoint x="620" y="-20" />
+              <mxPoint x="620" y="30" />
+              <mxPoint x="255" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#E5E7EB;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="360" width="740" x="70" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-23" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontColor=#111827;" value="&lt;b&gt;列车模拟引擎&lt;/b&gt;" vertex="1">
+          <mxGeometry height="34" width="300" x="98" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-24" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#6B7280;" value="模拟真实列车设备的运行行为" vertex="1">
+          <mxGeometry height="24" width="420" x="98" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F5F5F5;strokeColor=none;align=left;verticalAlign=top;" value="&lt;div style=&quot;text-align:left;padding:4px 8px;&quot;&gt;&lt;div style=&quot;font-size: 15px; font-weight: bold; color: rgb(17, 24, 39); margin-bottom: 6px;&quot;&gt;初始化数据加载&lt;/div&gt;&lt;div style=&quot;font-size: 12px; color: rgb(75, 85, 99); line-height: 1.5;&quot;&gt;加载基础数据&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="336" x="98" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F5F5F5;strokeColor=none;align=left;verticalAlign=top;" value="&lt;div style=&quot;text-align:left;padding:4px 8px;&quot;&gt;&lt;div style=&quot;font-size:15px;font-weight:bold;color:#111827;margin-bottom:6px;&quot;&gt;列车模拟状态（JVM 内存）&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#4B5563;line-height:1.5;&quot;&gt;维护内存中实时运行上下文&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="332" x="450" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F5F5F5;strokeColor=none;align=left;verticalAlign=top;" value="&lt;div style=&quot;text-align:left;padding:4px 8px;&quot;&gt;&lt;div style=&quot;font-size: 15px; font-weight: bold; color: rgb(17, 24, 39); margin-bottom: 6px;&quot;&gt;运行状态模拟&lt;/div&gt;&lt;div style=&quot;font-size: 12px; color: rgb(75, 85, 99); line-height: 1.5;&quot;&gt;速度、位置、停站、车门、车厢状态&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="684" x="98" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F5F5F5;strokeColor=none;align=left;verticalAlign=top;" value="&lt;div style=&quot;text-align:left;padding:4px 8px;&quot;&gt;&lt;div style=&quot;font-size:15px;font-weight:bold;color:#111827;margin-bottom:6px;&quot;&gt;设备报文生成&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#4B5563;line-height:1.5;&quot;&gt;组装报文、设备标识、时间戳&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="332" x="450" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EEF7F0;strokeColor=#D1E7D6;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="360" width="252" x="848" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-36" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=19;fontColor=#111827;" value="&lt;b&gt;实时数据处理模块&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="300" x="876" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontColor=#4B5563;" value="与前端实时通信" vertex="1">
+          <mxGeometry height="22" width="400" x="876" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#D1E7D6;strokeWidth=1;fontSize=14;fontColor=#111827;" value="&lt;b&gt;接收设备报文&lt;/b&gt;" vertex="1">
+          <mxGeometry height="74" width="190" x="876" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#D1E7D6;strokeWidth=1;fontSize=14;fontColor=#111827;" value="&lt;b&gt;实时状态缓存&lt;/b&gt;" vertex="1">
+          <mxGeometry height="74" width="190" x="876" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#D1E7D6;strokeWidth=1;fontSize=14;fontColor=#111827;" value="&lt;b&gt;WebSocket 推送&lt;/b&gt;" vertex="1">
+          <mxGeometry height="74" width="190" x="876" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-43" edge="1" parent="1" source="YQekMKJYlpHaSLCrG0q4-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.5;endArrow=classic;fontColor=#4B5563;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YQekMKJYlpHaSLCrG0q4-35" value="业务数据持久化">
+          <mxGeometry relative="1" x="-0.0599" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="-20" />
+              <mxPoint x="620" y="30" />
+              <mxPoint x="974" y="30" />
+            </Array>
+            <mxPoint x="1010" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQekMKJYlpHaSLCrG0q4-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#F5F5F5;strokeColor=none;align=left;verticalAlign=top;" value="&lt;div style=&quot;text-align:left;padding:4px 8px;&quot;&gt;&lt;div style=&quot;font-size: 15px; font-weight: bold; color: rgb(17, 24, 39); margin-bottom: 6px;&quot;&gt;设备信号模拟&lt;/div&gt;&lt;div style=&quot;font-size: 15px; font-weight: bold; color: rgb(17, 24, 39); margin-bottom: 6px;&quot;&gt;&lt;span style=&quot;color: rgb(75, 85, 99); font-size: 12px; font-weight: 400;&quot;&gt;信号中断、恢复及报文发送控制&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="336" x="98" y="328" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
